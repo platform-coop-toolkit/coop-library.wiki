@@ -31,7 +31,17 @@ On the right side of the editing interface, you'll see places where you can clas
 - **Goal**
 - **Format**
 
-Of these six classifications, **Topic** and **Format** are the most important. Make sure they are filled out for your resource. If the resource is in a language other than English, you may not see many options for these classifications as you'll need to add a translation into the resource's language. For example, if you've added a French resource about the sharing economy, you might need to do the following:
+Of these six classifications, **Topic** and **Format** are the most important. Make sure they are filled out for your resource.
+
+If your resource was imported with existing topics, make sure that they will be helpful to users. Here are a few things to look out for when reviewing topics:
+
+- Some topics may be overly specific or convoluted, making it hard to find a resource. Consider replacing a topic like "Antitrust Laws and Competition Issues" with a pair of more concise topics like "Antitrust" and "Competition".
+- If a topic is the name of a country or region, assign that country or region under the **Region** classification instead and remove the topic.
+- If a topic is the name of one of the resource's authors, add the author name to the resource's **Author** field and remove the topic.
+
+## Classification and Translations
+
+If the resource is in a language other than English, you may not see many options for the above classifications as you'll need to add a translation into the resource's language. For example, if you've added a French resource about the sharing economy, you might need to do the following:
 
 1. Navigate to **Topics** (look in the menu on the left of the screen under Resources).
 
