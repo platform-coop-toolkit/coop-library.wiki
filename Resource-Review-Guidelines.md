@@ -1,1 +1,44 @@
-TK.
+# Resource Review Guidelines
+
+When reviewing a resource that has been added to the library, there are a few critical areas for review. These guidelines aim to streamline the process.
+
+## Core Data Verification
+
+Each resource _must_ have the following fields completed:
+
+- **Title**
+- **Link to resource**
+- **Publication year**
+
+Make sure these fields are filled out.
+
+Additionally, we recommend providing a clear, concise abstract or  description of the resource so that when a user clicks the resource card to view more details about the resource, they get some sense of its contents.
+
+## Title Check
+
+The title field should contain _only_ the title of the resource. If a publication name precedes the resource's title, remove the publication name and enter it into the **Publication name** field.
+
+If the title is excessively long, it maybe be hard to read on a resource in browse view. Consider adding a shorter version of the title to the **Short title** field.
+
+## Classification
+
+On the right side of the editing interface, you'll see places where you can classify the resource based on the following criteria:
+
+- **Co-op Type**
+- **Sector**
+- **Region**
+- **Topic**
+- **Goal**
+- **Format**
+
+Of these six classifications, **Topic** and **Format** are the most important. Make sure they are filled out for your resource. If the resource is in a language other than English, you may not see many options for these classifications as you'll need to add a translation into the resource's language. For example, if you've added a French resource about the sharing economy, you might need to do the following:
+
+1. Navigate to **Topics** (look in the menu on the left of the screen under Resources).
+
+2. Find the English topic for "Sharing Economy", and click the Edit link under it.
+
+3. Scroll down on the topic editing screen to the "Translations" section and click the **+** next to "Français". Add the French translation of the topic, and save.
+
+4. You'll now be able to assign the French translation of "Sharing Economy" to your resource.
+
+These same steps can be used to translate terms within all six classifications.
