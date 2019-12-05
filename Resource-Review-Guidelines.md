@@ -41,7 +41,7 @@ If your resource was imported with existing topics, make sure that they will be 
 
 ## Classification and Translations
 
-If the resource is in a language other than English, you may not see many options for the above classifications as you'll need to add a translation into the resource's language. For example, if you've added a French resource about the sharing economy, you might need to do the following:
+If the resource is in a language other than English, you may not see many options for the above classifications as  they don't currently exist in many languages (you'll need to add a translation of the classification into the resource's language). For example, if you've added a French resource about the sharing economy, you might need to do the following:
 
 1. Navigate to **Topics** (look in the menu on the left of the screen under Resources).
 
