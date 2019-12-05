@@ -16,7 +16,7 @@ Additionally, we recommend providing a clear, concise abstract or  description o
 
 ## Title Check
 
-The title field should contain _only_ the title of the resource. If a publication name precedes the resource's title, remove the publication name and enter it into the **Publication name** field.
+The title field should contain _only_ the title of the resource. If a publication name precedes the resource's title, remove the publication name and enter it into the **Publication name** field instead.
 
 If the title is excessively long, it may be hard to read on a resource in browse view. Consider adding a shorter version of the title to the **Short title** field.
 
