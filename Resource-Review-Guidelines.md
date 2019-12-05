@@ -12,7 +12,7 @@ Each resource _must_ have the following fields completed:
 
 Make sure these fields are filled out.
 
-Additionally, we recommend providing a clear, concise abstract or  description of the resource so that when a user clicks the resource card to view more details about the resource, they get some sense of its contents.
+Additionally, we recommend providing a clear, concise abstract or  description of the resource so that when a user clicks the resource card to view more details about the resource, they get some sense of its contents before opening the link.
 
 ## Title Check
 
