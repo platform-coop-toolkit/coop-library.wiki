@@ -8,7 +8,6 @@ Each resource _must_ have the following fields completed:
 
 - **Title**
 - **Link to resource**
-- **Publication year**
 
 Make sure these fields are filled out.
 
