@@ -39,14 +39,6 @@ If your resource was imported with existing topics, make sure that they will be 
 
 ## Classification and Translations
 
-If the resource is in a language other than English, you may not see many options for the above classifications as they don't currently exist in many languages (you'll need to add a translation of the classification into the resource's language). For example, if you've added a French resource about the sharing economy, you might need to do the following:
+If the resource is in a language other than English, you can still use the above classifications in English. However, when you are finished editing the resource and are ready to publish it, you'll need to complete the following steps to sync your resource into other languages.
 
-1. Navigate to **Topics** (look in the menu on the left of the screen under Resources).
-
-2. Find the English topic for "Sharing Economy", and click the Edit link under it.
-
-3. Scroll down on the topic editing screen to the "Translations" section and click the **+** next to "Français". Add the French translation of the topic, and save.
-
-4. You'll now be able to assign the French translation of "Sharing Economy" to your resource.
-
-These same steps can be used to translate terms within all six classifications.
+TODO.
