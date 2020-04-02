@@ -1,7 +1,3 @@
----
-permalink: /
----
-
 Welcome to the Platform Co-op Resource Library wiki.
 
 ## Table of Contents
