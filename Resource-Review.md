@@ -1,4 +1,4 @@
-When reviewing a resource that has been added to the library, there are a few critical areas for review. These guidelines aim to streamline the process.
+When reviewing and publishing resource that has been added to the library, there are a few key steps that need to be taken. These guidelines aim to streamline the process.
 
 ## Core Data Verification
 
@@ -9,6 +9,8 @@ Each resource _must_ have the following fields completed:
 - **Resource language**
 
 Make sure these fields are filled out.
+
+<img src="https://github.com/platform-coop-toolkit/coop-library/raw/dev/.github/docs/required-fields.png" alt="Screenshot of resource editor showing title, link to resource, and resource language fields." />
 
 Additionally, we recommend providing a clear, concise abstract or description of the resource so that when a user clicks the resource card to view more details about the resource, they get some sense of its contents before opening the link.
 
@@ -39,6 +41,6 @@ If your resource was imported with existing topics, make sure that they will be 
 
 ## Classification and Translations
 
-If the resource is in a language other than English, you can still use the above classifications in English. However, when you are finished editing the resource and are ready to publish it, you'll need to complete the following steps to sync your resource into other languages.
+If the resource is in a language other than English, you can still use the above classifications in English. However, when you are finished editing the resource and are ready to publish it, you'll need to complete the following steps to sync your resource, and its classifications, into other languages.
 
 TODO.
