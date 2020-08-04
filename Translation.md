@@ -43,22 +43,20 @@ This page contains the user's settings. It doesn't have any editable content, as
 
 ## Resources
 
-Resources behave differently than other content. Visitors to the Resource Library should be shown resources in all languages, but they will be given the ability to filter by their preferred language. As such, most resources do not need to be translated, but instead need to be synchronized. To synchronize a resource, follow these steps:
+Visitors to the Resource Library will be shown resources in all languages, and given the ability to filter by their preferred language. As such, resources do not need to be translated unless there are versions of the resource available in multiple languages. To synchronize a resource, follow these steps:
 
-1. In the Resources list, check the resource you wish to synchronize.
+1. In the Resources list, check the resource you wish to translate.
 2. Click "Bulk Actions". Choose "Translate".
 3. Click "Apply".
-4. Check the languages into which the resource needs to be synchronized.
-5. Choose "Synchronize original items to selected languages".
+4. Check the languages into which the page needs to be translated.
+5. Choose "Copy original items to selected languages".
 6. Click "Submit".
 
-The library will synchronize the resources into the selected language or languages, and create copies of any terms (goals, topics, co-op types, sectors, regions, and formats) assigned to it in these languages as well (see below). Now, whenever you edit any copy of this resource in any language, the copies in other languages will be updated.
+The library will copy the resource into the selected language or languages, and assign translated versions of any terms (goals, topics, co-op types, sectors, regions, and formats). You can then update the copy with the translated title, summary, and a link to the version of the resource in the alternate languange.
 
 <!-- Screenshot: bulk translation interface -->
 
-A small number of resources have copies in multiple languages. If a resource has been fully translated into different languages, you will want to choose "Copy original items to selected languages" in step 5, then add translated content to the copy.
-
-When editing a resource, you can see if it has been translated or synchronized. The "Languages" box on the right side of the resource editor shows a list of languages with pencil icons for resources which are translated, and sync icons for resources which are synchronized. Clicking the pencil will take you to the editor for the translated resource. Clicking the sync icon next to a language and clicking "Update" will unsynchronize (or synchronize) the resource into that language.
+When editing a resource, you can see if it has been translated. The "Languages" box on the right side of the resource editor shows a list of languages with pencil icons for resources which are translated. Clicking the pencil will take you to the editor for the translated resource.
 
 <!-- Screenshot: translation status -->
 
@@ -75,4 +73,18 @@ Terms are used to classify resources, and are grouped under the classification h
 
 ## Menus
 
-TODO.
+Site navigation menus need to be created for each language. There are two: the Global Navigation menu, and the Primary Navigation menu.
+
+From "Appearance &rarr; Menus", click the "Manage Locations" tab. Click "Use new menu" next to the menu you are adding, then give it an appropriate tile (such as "Global Menu (Español)" or "Primary Menu (Français)") and click "Create".
+
+If you're working on the Global Menu, you will need to add two "Custom Links": the first to https://platform.coop and the second to the Resource Library (you can link to the Resource Library by using the URL "/"). The link to https://platform.coop should be labelled "Platform Cooperativism Consortium" in all languages, and the link to the Resource Library should use the translated label from the [Google Sheet of translations](https://docs.google.com/spreadsheets/d/1EYLhVwczLZ2bcs6H_iERhMZsVqcqsHjk-IBkGKwn9a0/edit#gid=0).
+
+If you're working on the Primary Menu, you will need to start by adding two links to "Resource Archives", one nested under the other. You may need to switch languages to be able to select this item from "Resources &rarr; View All" under the "Add menu items" section on the left side of the page. The top-level item should be customized to use the navigation label "Explore", and the child item should be customized to use the navigation label "Browse all", translated into the menu language (the Google Sheet will be useful here).
+
+Once you've added the first two links, you will need to switch back to the language you're working in (make sure to click "Save Menu" first). Then you will need to add the four pages for "Topics", "Goals", "Formats" and "Sectors" as the next four children of "Explore". Again, you can refer to the Google Sheet to identify the appropriate pages in the menu language.
+
+The next top-level menu item is the page "My resources", and it has two children: "Favorites" and "Saved searches". You can add these from the pages section as well. Then you will need to add the last two pages: "About" and "Settings". Refer to the Google Sheet to find the names of these pages in the menu language.
+
+## Other Text
+
+The site title and tagline can be translated by visiting "Languages &rarr; Strings translations" and adding translations there.
