@@ -1,1 +1,0 @@
-To add global navigation, in the dashboard, add a new menu "Global Navigation" with a link to platform.coop as the first menu item, and a link to the Front Page as the second item. In menu locations, add this new "Global Navigation" menu to the Global Navigation location.
