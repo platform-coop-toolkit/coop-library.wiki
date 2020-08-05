@@ -1,3 +1,5 @@
+_General documentation for [Polylang](https://polylang.pro), which we use for multilingual content, can be [found here](https://polylang.pro/doc/)._
+
 Resource Library content — pages, resources, goals, topics, co-op types, sectors, regions, formats, and menus — must be translated or synchronized into the site's different languages. The approach for different types of content differs slightly, but the general rule is:
 
 _If you don't translate or synchronize a page, goal, topic, co-op type, sector, region, format, or menu into a language, this item will not be shown to visitors who access the library in that language._
