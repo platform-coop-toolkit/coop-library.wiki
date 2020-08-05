@@ -100,3 +100,9 @@ The next top-level menu item is the page "My resources", and it has two children
 ## Other Text
 
 The site title and tagline can be translated by visiting "Languages &rarr; Strings translations" and adding translations there.
+
+## Enabling Languages
+
+Once content has been added for a given language, you can enable it for visitors of the site by updating the "Localization" settings screen on the site dashboard:
+
+![Screenshot of localization settings page.](https://files.inclusivedesign.ca/s/Y5i5xo2Ggban8FR/preview)
