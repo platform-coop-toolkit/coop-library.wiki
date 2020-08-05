@@ -73,6 +73,8 @@ Terms are used to classify resources, and are grouped under the classification h
 
 ## Menus
 
+[Tutorial video](https://files.inclusivedesign.ca/s/NRJmpCd5QxtXwD9)
+
 Site navigation menus need to be created for each language. There are two: the Global Navigation menu, and the Primary Navigation menu.
 
 From "Appearance &rarr; Menus", click the "Manage Locations" tab. Click "Use new menu" next to the menu you are adding, then give it an appropriate tile (such as "Global Menu (Español)" or "Primary Menu (Français)") and click "Create".
