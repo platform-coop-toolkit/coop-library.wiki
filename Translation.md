@@ -1,23 +1,27 @@
 Resource Library content — pages, resources, goals, topics, co-op types, sectors, regions, formats, and menus — must be translated or synchronized into the site's different languages. The approach for different types of content differs slightly, but the general rule is:
 
-_If you don't translate or synchronize a page, resource, goal, topic, co-op type, sector, region, or format into a language, this item will not be shown to visitors who access the library in that language._
+_If you don't translate or synchronize a page, goal, topic, co-op type, sector, region, or format into a language, this item will not be shown to visitors who access the library in that language._
 
 The translation and synchronization workflow for each content type is described below.
 
 ## Pages
 
-There are ten pages on the library website. These pages must be translated into all languages. To translate a page, follow these steps:
+There are ten pages on the library website. These pages must be translated into all languages. To translate a page, first check the resource you wish to translate in the Pages list. Then:
 
-1. In the Pages list, check the page you wish to translate.
-2. Click "Bulk Actions". Choose "Translate".
-3. Click "Apply".
-4. Check the languages into which the page needs to be translated.
-5. Choose "Copy original items to selected languages".
-6. Click "Submit".
+1. Click "Bulk Actions". Choose "Translate".
+2. Click "Apply".
+3. Check the languages into which the page needs to be translated.
+4. Choose "Copy original items to selected languages".
+5. Click "Submit".
 
 The library will copy the pages into the selected language or languages. You will then need to update each translated page title into the appropriate language, and for the "About" page, translate its content. If you're only seeing the original (English) pages, you might need to click the "English" menu at the top of the screen and choose "Show All Languages".
 
-<!-- Screenshots: bulk translation interface, language menu. -->
+Alternatively, you can create a new translation directly from the edit screen of an individual page. In the Languages box on the right side of the screen, complete the following steps:
+
+1. Click the copy icon above the list of languages which will tell the translation system that you want to create a new page with a copy of the existing page's data.
+2. Click the plus (+) icon next to the language for which you want to add a translation.
+
+![Screenshot of individual resource translation interface.](https://files.inclusivedesign.ca/s/6JGgNySrG4QBkHJ/preview)
 
 The library currently includes the following pages, but more may be added in the future.
 
@@ -43,18 +47,24 @@ This page contains the user's settings. It doesn't have any editable content, as
 
 ## Resources
 
-Visitors to the Resource Library will be shown resources in all languages, and given the ability to filter by their preferred language. As such, resources do not need to be translated unless there are versions of the resource available in multiple languages. To synchronize a resource, follow these steps:
+Visitors to the Resource Library will be shown resources in all languages, and given the ability to filter by their preferred language. As such, resources do not need to be translated unless there are versions of the resource available in multiple languages. To translate a resource, first check the resource you wish to translate in the Resources list. Then:
 
-1. In the Resources list, check the resource you wish to translate.
-2. Click "Bulk Actions". Choose "Translate".
-3. Click "Apply".
-4. Check the languages into which the page needs to be translated.
-5. Choose "Copy original items to selected languages".
-6. Click "Submit".
+1. Click "Bulk Actions". Choose "Translate".
+2. Click "Apply".
+3. Check the languages into which the page needs to be translated.
+4. Choose "Copy original items to selected languages".
+5. Click "Submit".
 
-The library will copy the resource into the selected language or languages, and assign translated versions of any terms (goals, topics, co-op types, sectors, regions, and formats). You can then update the copy with the translated title, summary, and a link to the version of the resource in the alternate languange.
+![Screenshot of bulk translation interface.](https://files.inclusivedesign.ca/s/2qC4nW5RqCFxKAq/preview)
 
-<!-- Screenshot: bulk translation interface -->
+The library will copy the resource into the selected language or languages, and assign translated versions of any terms (goals, topics, co-op types, sectors, regions, and formats). You can then update the copy with the translated title, summary, and a link to the version of the resource in the alternate language.
+
+Alternatively, you can create a new translation directly from the edit screen of an individual resource. In the Languages box on the right side of the screen, complete the following steps:
+
+1. Click the copy icon above the list of languages which will tell the translation system that you want to create a new resource with a copy of the existing resource's data.
+2. Click the plus (+) icon next to the language for which you want to add a translation.
+
+![Screenshot of individual resource translation interface.](https://files.inclusivedesign.ca/s/6JGgNySrG4QBkHJ/preview)
 
 When editing a resource, you can see if it has been translated. The "Languages" box on the right side of the resource editor shows a list of languages with pencil icons for resources which are translated. Clicking the pencil will take you to the editor for the translated resource.
 
